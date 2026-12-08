@@ -125,8 +125,8 @@ Los tests automatizados (tests/test_rag.py) comprueban la ingesta sin duplicados
 
 ### Conclusiones
 
-• Impacto del tamaño de fragmento (Chunking): La comparativa A/B demuestra un compromiso claro entre fidelidad y pertinencia. Los fragmentos amplios (Chunk = 350) garantizan una fidelidad perfecta (Faithfulness = 1.000) al conservar el contexto íntegro, mientras que los fragmentos cortos (Chunk = 150) eliminan ruido y mejoran la precisión directa de la respuesta (AnswerRelevancy = 0.817).
-• Separar recuperación y generación permite diagnosticar fallos reales: Medir Recall@5 (0.857) y Precision@5 (0.171) de forma independiente a Ragas permitió detectar que los 5 fallos en preguntas respondibles no se debían a alucinaciones del LLM, sino al umbral de similitud (0.35) que filtró fragmentos válidos.
-• Control de alucinaciones y eficiencia en costes: El sistema alcanzó un 100 % (6/6) de rechazo correcto en preguntas sin evidencia, evitando tanto inventar información como gastar tokens innecesarios en llamadas al generador.
-• Fiabilidad continua mediante observabilidad y pytest: Registrar cada traza en Langfuse y automatizar pruebas con respuestas simuladas y umbrales de regresión permite validar cambios de configuración de forma reproducible, rápida y sin costes ocultos.
+* Impacto del tamaño de fragmento (Chunking): La comparativa A/B demuestra un compromiso claro entre fidelidad y pertinencia. Los fragmentos amplios (Chunk = 350) garantizan una fidelidad perfecta (Faithfulness = 1.000) al conservar el contexto íntegro, mientras que los fragmentos cortos (Chunk = 150) eliminan ruido y mejoran la precisión directa de la respuesta (AnswerRelevancy = 0.817).
+* Separar recuperación y generación permite diagnosticar fallos reales: Medir Recall@5 (0.857) y Precision@5 (0.171) de forma independiente a Ragas permitió detectar que los 5 fallos en preguntas respondibles no se debían a alucinaciones del LLM, sino al umbral de similitud (0.35) que filtró fragmentos válidos.
+* Control de alucinaciones y eficiencia en costes: El sistema alcanzó un 100 % (6/6) de rechazo correcto en preguntas sin evidencia, evitando tanto inventar información como gastar tokens innecesarios en llamadas al generador.
+* Fiabilidad continua mediante observabilidad y pytest: Registrar cada traza en Langfuse y automatizar pruebas con respuestas simuladas y umbrales de regresión permite validar cambios de configuración de forma reproducible, rápida y sin costes ocultos.
 

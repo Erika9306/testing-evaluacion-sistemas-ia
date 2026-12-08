@@ -1,0 +1,21 @@
+GUÍA DE INCORPORACIÓN Y EQUIPAMIENTO TÉCNICO - EMPRESA S.L.
+1. El primer día de incorporación se entrega un portátil MacBook Pro M3 o ThinkPad X1 Carbon según el perfil.
+2. Junto al portátil se entrega un monitor externo de 27 pulgadas con resolución 4K.
+3. El kit de bienvenida incluye teclado mecánico inalámbrico, ratón ergonómico y auriculares con cancelación de ruido.
+4. Cada empleado cuenta con un presupuesto anual de 1.200 euros para formación técnica libre.
+5. El presupuesto de formación puede usarse para cursos, libros técnicos, certificaciones o congresos.
+6. La renovación del equipo portátil principal se realiza automáticamente cada 3 años.
+7. Para el puesto de teletrabajo en casa se ofrece una ayuda única de 150 euros para silla ergonómica.
+8. Las incidencias de hardware se tramitan abriendo un ticket en el portal interno de soporte.
+9. Si un equipo sufre una avería grave se entrega un portátil de sustitución en menos de 24 horas.
+10. Todo el equipamiento entregado es propiedad de la empresa y debe devolverse en buen estado.
+11. El primer día incluye una sesión de bienvenida de 2 horas con Recursos Humanos.
+12. A cada nueva incorporación se le asigna un compañero mentor durante sus primeros 30 días.
+13. Las licencias de software profesional como JetBrains o Docker Desktop se asignan el primer día.
+14. No está permitido pegar adhesivos ni modificar físicamente la carcasa de los equipos corporativos.
+15. El transporte del equipamiento al domicilio del empleado corre a cargo de la mensajería de la empresa.
+16. Las tarjetas de acceso físico al edificio se entregan en recepción tras firmar el registro.
+17. Si se pierde la tarjeta de acceso debe notificarse ese mismo día para desactivarla.
+18. Los monitores adicionales para oficina están disponibles bajo petición justificada.
+19. El soporte técnico presencial en oficina atiende de lunes a viernes de 09:00 a 18:00 horas.
+20. Al cumplir un año en la empresa se entrega un paquete de merchandising corporativo.

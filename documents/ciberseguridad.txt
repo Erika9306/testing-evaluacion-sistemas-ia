@@ -1,0 +1,21 @@
+PROTOCOLO DE CIBERSEGURIDAD Y CONTRASEÑAS - EMPRESA S.L.
+1. Las contraseñas corporativas deben tener una longitud mínima de 14 caracteres.
+2. Todas las claves deben incluir mayúsculas, minúsculas, números y símbolos especiales.
+3. Las contraseñas deben renovarse obligatoriamente cada 90 días.
+4. Es obligatorio activar la autenticación en dos pasos (2FA) en el correo y la VPN.
+5. Está estrictamente prohibido conectar memorias USB externas en los portátiles de la empresa.
+6. Cualquier intento o sospecha de phishing debe reportarse a seguridad@empresa.es en menos de 2 horas.
+7. Nunca se deben compartir credenciales de acceso ni siquiera con personal de soporte técnico.
+8. El bloqueo automático de pantalla debe configurarse a un máximo de 5 minutos de inactividad.
+9. Solo se permite instalar software incluido en el catálogo aprobado por el departamento de IT.
+10. El acceso a servidores de producción requiere conexión activa mediante la VPN corporativa.
+11. Está prohibido utilizar redes Wi-Fi públicas abiertas sin activar previamente la VPN.
+12. Los documentos confidenciales deben almacenarse cifrados en la nube corporativa y nunca en local.
+13. En caso de pérdida o robo del portátil se debe avisar inmediatamente al teléfono de guardia de IT.
+14. No está permitido reenviar correos corporativos a cuentas de correo personales.
+15. Todos los empleados deben completar el curso anual obligatorio de concienciación en ciberseguridad.
+16. Los permisos de acceso se revisan trimestralmente bajo el principio de mínimo privilegio.
+17. El uso de herramientas de inteligencia artificial externas con datos de clientes está prohibido.
+18. Las copias de seguridad de los repositorios de código se ejecutan automáticamente cada 6 horas.
+19. Al finalizar la relación laboral se revocan todos los accesos en el mismo momento de la baja.
+20. El incumplimiento grave de estas normas conlleva sanciones disciplinarias según el convenio.

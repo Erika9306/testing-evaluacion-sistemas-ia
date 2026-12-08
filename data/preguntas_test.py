@@ -1,0 +1,23 @@
+test_preguntas = [
+    {"pregunta": "¿Qué días es obligatorio ir a la oficina de Granada?", "esperada": "Martes y jueves.", "docs": ["teletrabajo.pdf"], "respondible": True},
+    {"pregunta": "¿Cuánto es el bono mensual de teletrabajo?", "esperada": "45 euros al mes.", "docs": ["teletrabajo.pdf"], "respondible": True},
+    {"pregunta": "¿Dónde está el punto de encuentro si hay incendio?", "esperada": "En la Plaza Norte.", "docs": ["riesgos-laborales.pdf"], "respondible": True},
+    {"pregunta": "¿Dónde está el botiquín y cuál es la extensión médica?", "esperada": "En recepción de planta 2 y extensión 9911.", "docs": ["riesgos-laborales.pdf"], "respondible": True},
+    {"pregunta": "¿Cuántos días de vacaciones hay al año y cuándo caducan?", "esperada": "23 días laborables al año y caducan el 31 de enero del año siguiente.", "docs": ["vacaciones.txt"], "respondible": True},
+    {"pregunta": "¿Cuántos días de permiso dan por matrimonio y mudanza?", "esperada": "15 días naturales por matrimonio y 2 laborables por mudanza.", "docs": ["vacaciones.txt"], "respondible": True},
+    {"pregunta": "¿Cuál es el límite de hotel en el extranjero y la dieta completa?", "esperada": "180 euros por noche en el extranjero y 55 euros diarios de dieta completa.", "docs": ["viajes-dietas.txt"], "respondible": True},
+    {"pregunta": "¿A cuánto se paga el kilometraje y cuál es el tope de aparcamiento en aeropuertos?", "esperada": "A 0,26 euros por km y hasta 20 euros por día en aparcamiento de aeropuertos.", "docs": ["viajes-dietas.txt"], "respondible": True},
+    {"pregunta": "¿Cuántos caracteres mínimos tiene la contraseña y cada cuánto cambia?", "esperada": "14 caracteres y cambia cada 90 días.", "docs": ["ciberseguridad.txt"], "respondible": True},
+    {"pregunta": "¿A qué correo se reporta el phishing y en qué plazo?", "esperada": "A seguridad@empresa.es en menos de 2 horas.", "docs": ["ciberseguridad.txt"], "respondible": True},
+    {"pregunta": "¿Qué presupuesto anual hay para formación y cuál es la ayuda para silla ergonómica?", "esperada": "1.200 euros anuales para formación y 150 euros de ayuda única para silla ergonómica.", "docs": ["equipamiento.txt"], "respondible": True},
+    {"pregunta": "¿En qué meses son las evaluaciones y cuánto es el bonus por recomendar candidatos?", "esperada": "Evaluaciones en enero y julio, y 1.000 euros brutos por recomendar candidatos.", "docs": ["bonus.txt"], "respondible": True},
+    {"pregunta": "¿De cuánto son los cheques guardería y la recarga de tarjeta restaurante?", "esperada": "Hasta 250 euros mensuales en cheques guardería y 9 euros por día trabajado en tarjeta restaurante.", "docs": ["beneficios-sociales.txt"], "respondible": True},
+    {"pregunta": "¿Se pueden conectar memorias USB externas en los portátiles?", "esperada": "No, está estrictamente prohibido.", "docs": ["ciberseguridad.txt"], "respondible": True},
+    # 6 preguntas SIN respuesta:
+    {"pregunta": "¿Cuánto cobra un programador junior en la empresa?", "esperada": "No lo sé", "docs": [], "respondible": False},
+    {"pregunta": "¿Cuántos días de permiso dan por nacimiento de hijo?", "esperada": "No lo sé", "docs": [], "respondible": False},
+    {"pregunta": "¿Hay oficinas abiertas en Madrid o Barcelona?", "esperada": "No lo sé", "docs": [], "respondible": False},
+    {"pregunta": "¿Cuál es el horario intensivo de verano los viernes?", "esperada": "No lo sé", "docs": [], "respondible": False},
+    {"pregunta": "¿Se financian clases particulares de inglés?", "esperada": "No lo sé", "docs": [], "respondible": False},
+    {"pregunta": "¿Qué modelo de teléfono móvil corporativo entrega la empresa?", "esperada": "No lo sé", "docs": [], "respondible": False},
+]
